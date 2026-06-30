@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(notepad *)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\Preetham\\\\OneDrive\\\\Desktop\\\\Python\\\\Python Data Enginner Path\" -Exclude \".venv\" | Where-Object { $_.Name -ne \".venv\" } | Select-Object Name, LastWriteTime)"
+    ]
+  }
+}
