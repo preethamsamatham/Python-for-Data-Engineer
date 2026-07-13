@@ -2,7 +2,12 @@
   "permissions": {
     "allow": [
       "Bash(notepad *)",
-      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\Preetham\\\\OneDrive\\\\Desktop\\\\Python\\\\Python Data Enginner Path\" -Exclude \".venv\" | Where-Object { $_.Name -ne \".venv\" } | Select-Object Name, LastWriteTime)"
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\Preetham\\\\OneDrive\\\\Desktop\\\\Python\\\\Python Data Enginner Path\" -Exclude \".venv\" | Where-Object { $_.Name -ne \".venv\" } | Select-Object Name, LastWriteTime)",
+      "PowerShell(Get-CimInstance *)",
+      "PowerShell(Get-Service *)",
+      "Bash(powershell -Command \"Get-ChildItem -Path 'C:\\\\Program Files\\\\MongoDB Compass','C:\\\\Users\\\\Preetham\\\\AppData\\\\Local\\\\MongoDBCompass' -ErrorAction SilentlyContinue | Select-Object FullName\")",
+      "Bash(powershell -Command \"Get-Process -Name mongod -ErrorAction SilentlyContinue; Get-Service -Name MongoDB -ErrorAction SilentlyContinue\")",
+      "Bash(powershell -Command \"Start-Process 'C:\\\\Users\\\\Preetham\\\\AppData\\\\Local\\\\MongoDBCompass\\\\MongoDBCompass.exe'\")"
     ]
   }
 }
