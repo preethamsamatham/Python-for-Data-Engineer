@@ -8,7 +8,8 @@
       "Bash(powershell -Command \"Get-ChildItem -Path 'C:\\\\Program Files\\\\MongoDB Compass','C:\\\\Users\\\\Preetham\\\\AppData\\\\Local\\\\MongoDBCompass' -ErrorAction SilentlyContinue | Select-Object FullName\")",
       "Bash(powershell -Command \"Get-Process -Name mongod -ErrorAction SilentlyContinue; Get-Service -Name MongoDB -ErrorAction SilentlyContinue\")",
       "Bash(powershell -Command \"Start-Process 'C:\\\\Users\\\\Preetham\\\\AppData\\\\Local\\\\MongoDBCompass\\\\MongoDBCompass.exe'\")",
-      "Bash(python ConnectionPooling.py)"
+      "Bash(python ConnectionPooling.py)",
+      "Bash(python -c ' *)"
     ]
   }
 }
